@@ -34,5 +34,13 @@ TABULEIRO.C
 Esse arquivo possui duas funcoes; void mostrar_tabuleiro(char tabuleiro[3][3]); e int verificavitoria(char tabuleiro[3][3]);
 que serão chamadas durante a main.c.Esse arquivo só faz isso. 
 
+JOGADOR.H
+Responsável por cadastrar informações dos jogador. Dentro dele esta a struct jogador Dentro dele a tambem as funcoes; 
+void cadastrar_jogadores(struct Jogador jogadores[]);
+serve para escrever o cadastro das informações de um jogador.
+void mostrar_jogadores(struct Jogador jogadores[]);
+ele monstra as informações escritas
+
+
 
 
