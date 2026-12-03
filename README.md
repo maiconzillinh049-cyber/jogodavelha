@@ -30,5 +30,9 @@ No código, ela retorna:
 0: quando não encontra uma combinação vencedora.
 A verificação das vitorias foram feitas das seguintes formas: um for para verificação de linha, for para colunas, if para diagonal e outro if para a diagonal contraria. Caso não tenha vitória retorna 0.Um detalhe importante: como as posições vazias do tabuleiro começam com números diferentes (1 até 9), a comparação não considera essas posições como uma vitória.
 
+TABULEIRO.C
+Esse arquivo possui duas funcoes; void mostrar_tabuleiro(char tabuleiro[3][3]); e int verificavitoria(char tabuleiro[3][3]);
+que serão chamadas durante a main.c.Esse arquivo só faz isso. 
+
 
 
