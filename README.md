@@ -46,7 +46,24 @@ Dentro desse arquivo têm o #include "jogador .h", que importa o arquivo jogador
 o programa solicita o nome do preimeiro jogador, armazena o nome em um vetor, solicita o nomo do segundo, guarda o nome do segundo e depois monstra os dois nomes. 
 
 JOGO.H
-Dentro desse arquivo temos apenas int iniciar_jogo(struct Jogador jogadores[]); que é a funcao utilizando a principal struct do codigo. 
+Dentro desse arquivo temos apenas int iniciar_jogo(struct Jogador jogadores[]); que é a funcao utilizando a principal struct do codigo
+
+JOGADOR.C
+ responsável por controlar o funcionamento principal de uma partida de jogo da velha. Ele organiza as jogadas dos dois jogadores, controla de quem é a vez, verifica se as posições escolhidas estão disponíveis e identifica quando alguém vence ou quando a partida termina em empate.
+Inicialmente, o código utiliza a biblioteca stdio.h, que permite realizar operações de entrada e saída de dados, como utilizar printf() e scanf(). Também inclui os arquivos jogo.h e tabuleiro.h, que contêm as declarações necessárias para utilizar as estruturas e funções desenvolvidas em outras partes do projeto.
+A função iniciar_jogo() recebe como parâmetro um vetor de estruturas do tipo Jogador, que contém as informações dos participantes, como seus nomes e a quantidade de jogadas realizadas.
+No início da função, é criado um tabuleiro de três linhas e três colunas, representado por uma matriz de caracteres. Cada posição recebe um número de 1 a 9, permitindo que os jogadores identifiquem facilmente onde desejam realizar suas jogadas.
+Em seguida, são declaradas algumas variáveis de controle. A variável jogada contabiliza quantas jogadas foram realizadas durante a partida, enquanto jogadorAtual identifica qual jogador deve jogar naquele momento. Também são utilizadas as variáveis posicao, linha e coluna para armazenar a posição escolhida e converter essa escolha para as coordenadas da matriz.
+O jogo acontece dentro de uma estrutura de repetição while, que permite realizar jogadas enquanto o número total de jogadas for menor que nove, que é a quantidade máxima de posições do tabuleiro.
+A cada rodada, a função mostrar_tabuleiro() é chamada para exibir o tabuleiro atualizado na tela. Depois, o programa solicita que o jogador atual escolha uma posição entre 1 e 9.
+O comando scanf() recebe a posição informada pelo jogador. Caso a entrada não seja um número inteiro, o programa informa que a entrada é inválida. Depois disso, verifica se a posição escolhida está dentro do intervalo permitido e se ela já foi ocupada por outro jogador.
+Quando uma posição válida é escolhida, o programa transforma o número informado em coordenadas da matriz, utilizando cálculos matemáticos para descobrir a linha e a coluna correspondentes.
+Após identificar a posição, o programa verifica qual jogador está realizando a jogada. O primeiro jogador marca a posição com X, enquanto o segundo jogador utiliza O. Também é incrementado o contador de jogadas do jogador correspondente e o contador geral da partida.
+Depois de cada jogada, o programa chama a função verificavitoria(), que analisa o tabuleiro para verificar se algum jogador conseguiu formar uma sequência vencedora. Caso exista um vencedor, o tabuleiro é exibido novamente, uma mensagem informa o nome do jogador vencedor e a função retorna a quantidade de jogadas realizadas.
+Se ninguém vencer e todas as nove posições forem preenchidas, o programa exibe o tabuleiro final, informa que a partida terminou em empate e retorna o total de jogadas realizadas.
+
+
+
 
 
 
