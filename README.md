@@ -39,7 +39,13 @@ Responsável por cadastrar informações dos jogador. Dentro dele esta a struct 
 void cadastrar_jogadores(struct Jogador jogadores[]);
 serve para escrever o cadastro das informações de um jogador.
 void mostrar_jogadores(struct Jogador jogadores[]);
-ele monstra as informações escritas
+ele monstra as informações escritas.
+
+JOGADOR.C
+Dentro desse arquivo têm o #include "jogador .h", que importa o arquivo jogador .h: esse arquivo  tem a estrutura jogador e as declacoes das funcoes que serao utilizadas nesse arquivo. é como se o .h apresentasse ao codigo quis funsoes existem, enquanto o .c explica o que elas funcionam. utilizando as funcoes cadastrar jogador e monstrar jogador  o processo completo que esse arquivo faz é o seguinte : 
+o programa solicita o nome do preimeiro jogador, armazena o nome em um vetor, solicita o nomo do segundo, guarda o nome do segundo e depois monstra os dois nomes. 
+
+
 
 
 
