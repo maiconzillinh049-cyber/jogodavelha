@@ -45,6 +45,9 @@ JOGADOR.C
 Dentro desse arquivo têm o #include "jogador .h", que importa o arquivo jogador .h: esse arquivo  tem a estrutura jogador e as declacoes das funcoes que serao utilizadas nesse arquivo. é como se o .h apresentasse ao codigo quis funsoes existem, enquanto o .c explica o que elas funcionam. utilizando as funcoes cadastrar jogador e monstrar jogador  o processo completo que esse arquivo faz é o seguinte : 
 o programa solicita o nome do preimeiro jogador, armazena o nome em um vetor, solicita o nomo do segundo, guarda o nome do segundo e depois monstra os dois nomes. 
 
+JOGO.h 
+Dentro desse arquivo temos apenas int iniciar_jogo(struct Jogador jogadores[]); que é a funcao utilizando a principal struct do codigo 
+
 
 
 
