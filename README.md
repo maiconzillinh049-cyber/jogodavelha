@@ -1,22 +1,24 @@
 # jogodavelha 
-Meu código desenvolve um jogo da velha para dois jogadores. O programa permite cadastrar o nome dos dois participantes, criar e exibir o tabuleiro, escolher as posições das jogadas e verificar se uma posição já está ocupada. Também alterna automaticamente entre os jogadores, verifica se alguém venceu, conta quantas jogadas cada participante realizou e salva os resultados em um arquivo chamado dados.txt.
-STRUCT JOGADOR
+# MAICON RAFAEL DA SILVA ZILLI
+
+#Meu código desenvolve um jogo da velha para dois jogadores. O programa permite cadastrar o nome dos dois participantes, criar e exibir o tabuleiro, escolher as posições das jogadas e verificar se uma posição já está ocupada. Também alterna automaticamente entre os jogadores, verifica se alguém venceu, conta quantas jogadas cada participante realizou e salva os resultados em um arquivo chamado dados.txt.
+##STRUCT JOGADOR
 Essa é uma das partes importantes do programa. Criei uma estrutura chamada Jogador, utilizando o comando struct. Uma estrutura permite agrupar diferentes informações dentro de um mesmo tipo de dado. Nesse caso, cada jogador possui duas informações: char nome[50], que armazena o nome do jogador, permitindo até 49 caracteres mais o caractere final \0, e int numeroJogadas, que armazena a quantidade de jogadas realizadas pelo participante.
-TABULEIRO.H
+##TABULEIRO.H
 Esse arquivo possui a função mostrar_tabuleiro(), responsável por mostrar o tabuleiro do jogo da velha na tela. Dentro dela, temos a declaração void mostrar_tabuleiro(char tabuleiro[3][3]), que recebe a matriz do tabuleiro. Também existe um laço de repetição for, que percorre as três linhas do tabuleiro.
 Durante essa repetição, o programa utiliza o comando printf() para imprimir os três elementos de cada linha. O %c é utilizado porque cada posição do tabuleiro armazena um caractere, como X, O ou um número.
 Dentro desse arquivo também temos a função verifica_vitoria(), que é responsável por verificar se algum jogador conseguiu vencer. Ela recebe a matriz do tabuleiro e retorna um valor do tipo char. Quando encontra uma combinação vencedora, retorna 1; quando não encontra, retorna 0.
 As verificações de vitória são feitas por meio de laços for, que verificam as linhas e as colunas, e de comandos if, que verificam as diagonais principal e secundária. Caso não exista uma vitória, a função retorna 0. Um detalhe importante é que as posições vazias do tabuleiro começam com números diferentes, de 1 a 9, evitando que essas posições sejam consideradas uma combinação vencedora.
-TABULEIRO.C
+##TABULEIRO.C
 Esse arquivo possui a implementação de duas funções: mostrar_tabuleiro() e verifica_vitoria(). Essas funções são responsáveis por exibir o tabuleiro e verificar se algum jogador venceu. Elas são utilizadas durante a execução do jogo, principalmente dentro da função que controla a partida.
-JOGADOR.H
+##JOGADOR.H
 Esse arquivo é responsável por declarar as informações e as funções relacionadas aos jogadores. Dentro dele está a estrutura Jogador, além das declarações das funções cadastrar_jogadores() e mostrar_jogadores(). A primeira é responsável por realizar o cadastro das informações dos participantes, enquanto a segunda apresenta os dados cadastrados na tela.
-JOGADOR.C
+##JOGADOR.C
 Dentro desse arquivo temos o comando #include "jogador.h", que importa o arquivo jogador.h, contendo a estrutura Jogador e as declarações das funções utilizadas. É como se o arquivo .h apresentasse ao código quais funções existem, enquanto o arquivo .c explica como elas funcionam.
 Utilizando as funções cadastrar_jogadores() e mostrar_jogadores(), o programa solicita o nome do primeiro jogador e armazena essa informação em um vetor. Depois, solicita o nome do segundo jogador, também guarda essa informação e, por último, mostra os nomes dos dois participantes.
-JOGO.H
+##JOGO.H
 Dentro desse arquivo temos a declaração da função int iniciar_jogo(struct Jogador jogadores[]);. Essa função é responsável por iniciar e controlar a partida, utilizando a estrutura Jogador para acessar as informações dos participantes.
-JOGO.C
+##JOGO.C
 Esse arquivo é responsável por controlar o funcionamento principal de uma partida de jogo da velha. Ele organiza as jogadas dos dois jogadores, controla de quem é a vez, verifica se as posições escolhidas estão disponíveis e identifica quando alguém vence ou quando a partida termina em empate.
 Inicialmente, o código utiliza a biblioteca stdio.h, que permite realizar operações de entrada e saída de dados, como utilizar printf() e scanf(). Também inclui os arquivos jogo.h e tabuleiro.h, que contêm as declarações necessárias para utilizar as funções desenvolvidas em outras partes do projeto.
 A função iniciar_jogo() recebe como parâmetro um vetor de estruturas do tipo Jogador, que contém as informações dos participantes, como seus nomes e a quantidade de jogadas realizadas.
@@ -26,13 +28,13 @@ O jogo acontece dentro de uma estrutura de repetição while, que permite realiz
 O comando scanf() recebe a posição informada pelo jogador. Caso a entrada não seja um número inteiro, o programa informa que ela é inválida. Depois disso, verifica se a posição escolhida está dentro do intervalo permitido e se já foi ocupada por outro jogador.
 Quando uma posição válida é escolhida, o programa transforma o número informado em coordenadas da matriz, utilizando cálculos matemáticos para descobrir a linha e a coluna correspondentes. Após identificar a posição, o programa verifica qual jogador está realizando a jogada. O primeiro jogador marca a posição com X, enquanto o segundo utiliza O. Também é incrementado o contador de jogadas do jogador correspondente e o contador geral da partida.
 Depois de cada jogada, o programa chama a função verifica_vitoria(), que analisa o tabuleiro para verificar se algum jogador conseguiu formar uma sequência vencedora. Caso exista um vencedor, o tabuleiro é exibido novamente, uma mensagem informa o nome do jogador vencedor e a função retorna a quantidade de jogadas realizadas. Se ninguém vencer e todas as nove posições forem preenchidas, o programa exibe o tabuleiro final, informa que a partida terminou em empate e retorna o total de jogadas realizadas.
-MAIN.C
+##MAIN.C
 Nesse arquivo são incluídos os arquivos jogador.h, jogo.h e arquivo.h, que contêm as declarações das funções utilizadas para cadastrar jogadores, iniciar a partida e salvar os resultados.
 A função principal main() começa exibindo uma mensagem de boas-vindas ao usuário, indicando o início do jogo. Em seguida, é declarado um vetor chamado jogadores, do tipo struct Jogador, com espaço para armazenar dois participantes. Esse vetor guarda as informações dos jogadores durante toda a execução da partida.
 Depois, a função cadastrar_jogadores() é chamada para realizar o cadastro dos dois participantes, armazenando suas informações no vetor. Logo após, a função mostrar_jogadores() é utilizada para exibir os dados cadastrados, permitindo visualizar os participantes antes do início da partida.
 Na sequência, a função iniciar_jogo() é chamada, recebendo o vetor de jogadores como parâmetro. Essa função controla toda a partida, incluindo as jogadas, a alternância entre os participantes e a identificação do vencedor ou do empate. O resultado retornado por essa função é armazenado na variável jogada, que representa a quantidade total de jogadas realizadas na partida.
 Após o encerramento do jogo, o programa exibe um relatório com os resultados das jogadas. Para isso, utiliza uma estrutura de repetição for, que percorre o vetor de jogadores e apresenta o nome e a quantidade de jogadas realizadas por cada participante. Por fim, a função salvar_dados() é chamada para armazenar os dados dos jogadores e o total de jogadas em um arquivo, permitindo registrar os resultados da partida. O programa termina com o comando return 0, indicando que sua execução foi finalizada corretamente.
-USO DE IA
+##USO DE IA
 Inicialmente, não pretendia utilizar inteligência artificial, pois queria desenvolver algo mais simples e que conseguisse fazer sozinho. Porém, tive muita dificuldade na hora de fazer as posições da matriz, numeradas de 1 a 9, serem substituídas pelos caracteres X e O. Foi nesse momento que utilizei a IA pela primeira vez.
 Outro momento em que utilizei a inteligência artificial foi na separação dos arquivos .c e .h. Eu não estava conseguindo organizar meu código dentro desses arquivos, então pedi ao ChatGPT que fizesse essa separação por mim, e ele realizou o processo sem apresentar erros.
 
