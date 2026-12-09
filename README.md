@@ -15,9 +15,9 @@ registrar automaticamente o resultado e a pontuação de cada jogador;
 listar partidas, buscar por jogador e excluir partidas;
 exibir um ranking com jogos, vitórias, empates, derrotas, total de pontos e média;
 manter os dados salvos em arquivos de texto entre uma execução e outra.
+
 ## Como compilar e executar
-Ambiente usado (Code::Blocks, Dev-C++, VS Code, onlinegdb...) e passo a passo.
-Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
+Para compilamento do código foi utilizado o OnlineGDB. Para iniciar em perfeito estado deve-se colocar todos os módulos do projeto, separando eles em .h e .c. Para criar um módulo pode
 
 ## Módulos do projeto
 | Arquivo | Responsabilidade |
