@@ -91,12 +91,19 @@ um.
 ## Principais decisões tomadas durante o desenvolvimento
 
 • Divisão em módulos: cada .h declara as funções e cada .c as implementa, separando tabuleiro, jogadores, partidas, jogo e utilitários.
+
 • datatypes.h central: as structs e constantes ficam em um único arquivo, para todos os módulos usarem os mesmos tipos.
+
 • Encapsulamento dos vetores: os vetores de jogadores e partidas são static dentro de seus módulos. Os demais módulos acessam os dados por funções (nomeDoJogador(), indiceJogador() etc.).
+
 • Tabuleiro numerado: cada casa começa com o caractere '1' a '9', o que facilita a escolha da jogada. A posição é convertida em linha e coluna com (posicao - 1) / 3 e (posicao - 1) % 3.
+
 • Entrada com fgets: a leitura com fgets e validação própria evita travamentos quando o usuário digita letras no lugar de números.
+
 • Arquivos de texto com ;: formato simples de ler e de conferir manualmente.
+
 • Resultado guardado por jogador: cada jogador tem seu próprio registro por partida, o que simplifica a busca por jogador e o cálculo do ranking.
+
 • Exclusão em cascata: apagar um jogador remove suas partidas, evitando registros sem dono.
 
 ## Registro do uso de ferramentas de IA
