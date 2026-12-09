@@ -47,6 +47,11 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 |---------|------------------|
 |---------|------------------|
 ## Arquivos utilizados para armazenamento
+
+• jogadores.txt: um jogador por linha, no formato id;nome.
+• partidas.txt: uma partida por linha, no formato id_partida;id_jogador;resultado;pontuacao
+
+## Regras de negócio implementadas
 • Para jogar, os dois jogadores precisam estar cadastrados e ter IDs diferentes.
 • O ID do jogador deve ser um número não negativo e único. O nome não pode ser vazio, e o caractere ; é trocado por espaço para não quebrar o arquivo.
 • Limites: 100 jogadores e 500 partidas.
@@ -61,6 +66,5 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 • A busca de jogadores pelo nome ignora maiúsculas e minúsculas e aceita parte do nome.
 • O ranking é ordenado pelo total de pontos e, em caso de empate, pelo número de vitórias.
 
-## Regras de negócio implementadas
 ## Principais decisões tomadas durante o desenvolvimento
 ## Registro do uso de ferramentas de IA
