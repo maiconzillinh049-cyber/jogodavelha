@@ -33,7 +33,9 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 
 ## Principais structs utilizadas
 • Jogador: int id (identificador único) e char nome[50].
+
 • Partida: int id_partida, int id_jogador, int resultado (VITORIA, EMPATE ou DERROTA) e int pontuacao.
+
 • Tabuleiro: char celula[3][3] (guarda '1' a '9' enquanto livre, e 'X' ou 'O' quando ocupada) e int jogadas (quantas casas já foram marcadas).
 
 
