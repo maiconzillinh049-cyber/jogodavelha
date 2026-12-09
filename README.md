@@ -78,3 +78,7 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 • Exclusão em cascata: apagar um jogador remove suas partidas, evitando registros sem dono.
 
 ## Registro do uso de ferramentas de IA
+Inicialmente, não pretendia usar IA, pois queria desenvolver algo mais simples e fazer sozinho. A IA foi usada em dois momentos:
+
+1. Substituição das posições numeradas (1 a 9) por X e O na matriz: tive muita dificuldade com essa parte e usei IA pela primeira vez aqui.
+2. Separação dos arquivos .c e .h: não estava conseguindo organizar o código nesses arquivos, então pedi ao ChatGPT que fizesse a separação. Ele realizou o processo sem apresentar erros.
