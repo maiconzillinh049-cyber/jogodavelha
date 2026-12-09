@@ -48,9 +48,9 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 | cadastrarJogador(), listarJogadores(), buscarJogador(), alterarJogador(), excluirJogador(). |------------------|
 | carregarJogadores() e salvarJogadores() |------------------|
 | indiceJogador(), totalJogadores(), idDoJogador() e nomeDoJogador() |------------------|
-|---------|------------------|
-|---------|--------------sss---|
-|---------|------------------|
+| registrarPartida(), listarPartidas(), buscarPartidasPorJogador(), excluirPartida() e removerPartidasDoJogador(). |------------------|
+| carregarPartidas() e salvarPartidas() |--------------sss---|
+| mostrarRanking() |------------------|
 |---------|------------------|
 |---------|------------------|
 |---------|------------------|
