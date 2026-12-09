@@ -57,21 +57,35 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 ## Arquivos utilizados para armazenamento
 
 • jogadores.txt: um jogador por linha, no formato id;nome.
+
 • prtidas.txt: uma partida por linha, no formato id_partida;id_jogador;resultado;pontuacao
 
 ## Regras de negócio implementadas
 • Para jogar, os dois jogadores precisam estar cadastrados e ter IDs diferentes.
+
 • O ID do jogador deve ser um número não negativo e único. O nome não pode ser vazio, e o caractere ; é trocado por espaço para não quebrar o arquivo.
+
 • Limites: 100 jogadores e 500 partidas.
+
 • O jogador 1 usa X e começa. O jogador 2 usa O. Os turnos se alternam a cada jogada.
+
 • As posições vão de 1 a 9. Posições inválidas ou já ocupadas não são aceitas, e o jogador joga de novo.
+
 • Digitar 0 desiste da partida. Ela é cancelada e nada é registrado.
+
 • Vence quem completar uma linha, coluna ou diagonal. Com o tabuleiro cheio e sem vencedor, a partida termina em empate.
+
 • Pontuação: vitória = 100, empate = 40, derrota = 0.
-• Cada partida gera dois registros, um por jogador, com o resultado do ponto de vista de cada um.
+
+• Cada partida gera dois registros, um por jogador, com o resultado do ponto de vista de cada
+um.
+
 • Ao excluir um jogador, todas as partidas dele também são excluídas.
+
 • O ID de cada nova partida é o maior ID existente mais 1.
+
 • A busca de jogadores pelo nome ignora maiúsculas e minúsculas e aceita parte do nome.
+
 • O ranking é ordenado pelo total de pontos e, em caso de empate, pelo número de vitórias.
 
 ## Principais decisões tomadas durante o desenvolvimento
