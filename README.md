@@ -51,8 +51,8 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 | registrarPartida(), listarPartidas(), buscarPartidasPorJogador(), excluirPartida() e removerPartidasDoJogador(). |------------------|
 | carregarPartidas() e salvarPartidas() |--------------sss---|
 | mostrarRanking() |------------------|
-|---------|------------------|
-|---------|------------------|
+| jogar() |------------------|
+| iniciarTabuleiro(), posicaoValida(), posicaoLivre(), marcar(), vencedor(), tabuleiroCheio() e exibirTabuleiro(). |------------------|
 |---------|------------------|
 ## Arquivos utilizados para armazenamento
 
