@@ -38,8 +38,8 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 
 
 ## Principais funções
-|---------|------------------|
-|---------|------------------|
+|lerString()|lê um texto e remove a quebra de linha.|
+|menuJogadores() e menuPartidas()| submenus|
 |---------|------------------|
 |---------|------------------|
 |---------|------------------|
