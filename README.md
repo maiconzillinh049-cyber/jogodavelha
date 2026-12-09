@@ -46,8 +46,8 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 | menuJogadores() e menuPartidas() | submenus |
 | lerInt() | lê uma linha com fgets e converte para inteiro, rejeitando textos e números maiores que 9999. Retorna -1 se a entrada acabar. |
 | cadastrarJogador(), listarJogadores(), buscarJogador(), alterarJogador(), excluirJogador(). |------------------|
-|---------|------------------|
-|---------|------------------|
+| carregarJogadores() e salvarJogadores() |------------------|
+| indiceJogador(), totalJogadores(), idDoJogador() e nomeDoJogador() |------------------|
 |---------|------------------|
 |---------|--------------sss---|
 |---------|------------------|
