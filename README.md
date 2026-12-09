@@ -7,7 +7,7 @@
 - Maicon Rafael Zilli
 
 ## Descrição do sistema
-O sistema gerencia partidas de jogo da velha entre dois jogadores cadastrados, em C, pelo terminal. A competição é registrada e acumulada em pontos. O programa permite:
+O sistema gerencia partidas de jogo da velha entre dois jogadores cadastrados, em C. A competição é registrada e acumulada em pontos. O programa permite:
 
 cadastrar, listar, buscar, alterar e excluir jogadores;
 jogar uma partida entre dois jogadores cadastrados (X contra O);
@@ -17,7 +17,7 @@ exibir um ranking com jogos, vitórias, empates, derrotas, total de pontos e mé
 manter os dados salvos em arquivos de texto entre uma execução e outra.
 
 ## Como compilar e executar
-Para compilamento do código foi utilizado o OnlineGDB. Para iniciar em perfeito estado deve-se colocar todos os módulos do projeto, separando eles em .h e .c. Para criar um módulo pode
+Para compilamento do código foi utilizado o OnlineGDB. Para iniciar em perfeito estado deve-se colocar todos os módulos do projeto, separando eles em .h e .c. Para criar um módulo pode ir no canto superior esquerdo e clicar em "new file", ou clicar Ctrl+M no teclado. Após isso, clique no canto superior direito para definir a linguagem de programação usada, que neste caso foi a C e inicializar o programa.
 
 ## Módulos do projeto
 | Arquivo | Responsabilidade |
