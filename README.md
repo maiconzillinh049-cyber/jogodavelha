@@ -46,10 +46,16 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 | cadastrarJogador(), listarJogadores(), buscarJogador(), alterarJogador(), excluirJogador(). |------------------|
 |---------|------------------|
 |---------|------------------|
+|---------|------------------|
+|---------|------------------|
+|---------|------------------|
+|---------|------------------|
+|---------|------------------|
+|---------|------------------|
 ## Arquivos utilizados para armazenamento
 
 • jogadores.txt: um jogador por linha, no formato id;nome.
-• partidas.txt: uma partida por linha, no formato id_partida;id_jogador;resultado;pontuacao
+• prtidas.txt: uma partida por linha, no formato id_partida;id_jogador;resultado;pontuacao
 
 ## Regras de negócio implementadas
 • Para jogar, os dois jogadores precisam estar cadastrados e ter IDs diferentes.
