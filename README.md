@@ -38,6 +38,7 @@ Exemplo pelo terminal: `gcc main.c participantes.c jogos.c arquivo.c -o sistema`
 
 
 ## Principais funções
+|---------|------------------|
 |lerString()|lê um texto e remove a quebra de linha.|
 |menuJogadores() e menuPartidas()| submenus|
 |lerInt()|lê uma linha com fgets e converte para inteiro, rejeitando textos e números maiores que 9999. Retorna -1 se a entrada acabar.|
